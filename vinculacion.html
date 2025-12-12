@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinculación - CBTIS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-4xl font-bold">Vinculación Empresarial</h1>
+            <p class="text-lg mt-2">Conexión entre educación y sector productivo</p>
+        </div>
+    </header>
+
+    <!-- Introducción -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="prose max-w-none bg-red-50 p-8 rounded-lg mb-8">
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    La Dirección de Vinculación Empresarial del CBTIS se dedica a establecer y mantener relaciones estratégicas con empresas del sector productivo, generando oportunidades de aprendizaje práctico y empleo para nuestros estudiantes y egresados.
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    Contamos con más de 150 convenios vigentes con empresas líderes en diversos sectores, facilitando la inserción de nuestros profesionales en el mercado laboral.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Convenios -->
+    <section class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Convenios Institucionales</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition">
+                    <h3 class="font-bold text-lg text-red-600 mb-3">🏢 Sector Tecnológico</h3>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>• Microsoft México</li>
+                        <li>• IBM Latinoamérica</li>
+                        <li>• Grupo Softtek</li>
+                        <li>• Tecnológica Monterrey</li>
+                    </ul>
+                    <p class="text-sm text-gray-600">15 convenios activos para prácticas y empleo</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition">
+                    <h3 class="font-bold text-lg text-green-600 mb-3">🏭 Industria Manufacturera</h3>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>• General Motors</li>
+                        <li>• Bosch Rexroth</li>
+                        <li>• Siemens México</li>
+                        <li>• Grupo Autofin</li>
+                    </ul>
+                    <p class="text-sm text-gray-600">12 convenios activos para prácticas y empleo</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition">
+                    <h3 class="font-bold text-lg text-purple-600 mb-3">💼 Servicios Financieros</h3>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>• BBVA México</li>
+                        <li>• Santander</li>
+                        <li>• Scotiabank</li>
+                        <li>• Grupo Financiero Inbursa</li>
+                    </ul>
+                    <p class="text-sm text-gray-600">8 convenios activos para prácticas y empleo</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition">
+                    <h3 class="font-bold text-lg text-orange-600 mb-3">🏗️ Construcción e Infraestructura</h3>
+                    <ul class="text-gray-700 space-y-2 mb-4">
+                        <li>• ICA Construcción</li>
+                        <li>• Cemex</li>
+                        <li>• Grupo Tribasa</li>
+                        <li>• Consorcio Constructor</li>
+                    </ul>
+                    <p class="text-sm text-gray-600">10 convenios activos para prácticas y empleo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prácticas Profesionales -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Prácticas Profesionales</h2>
+            <div class="bg-gradient-to-r from-red-50 to-red-100 border-l-4 border-red-600 p-8 rounded-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-bold text-lg text-red-600 mb-4">¿Qué son?</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Las prácticas profesionales son experiencias de aprendizaje en ambiente de trabajo real, donde los estudiantes aplican conocimientos teóricos en contextos empresariales reales.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            Durante 6 semanas, los estudiantes trabajan en áreas relacionadas con su especialidad bajo supervisión de profesionales experimentados.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-green-600 mb-4">Requisitos</h3>
+                        <ul class="text-gray-700 space-y-3">
+                            <li>✓ Haber cursado 3 semestres mínimo</li>
+                            <li>✓ Promedio académico de 7.0 o superior</li>
+                            <li>✓ Cumplimiento de asistencias</li>
+                            <li>✓ Carta de recomendación del maestro</li>
+                            <li>✓ Solicitud formal completada</li>
+                            <li>✓ Entrevista de selección</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-purple-600 mb-4">Beneficios</h3>
+                        <ul class="text-gray-700 space-y-3">
+                            <li>✓ Experiencia laboral real</li>
+                            <li>✓ Reconocimiento de horas trabajadas</li>
+                            <li>✓ Posible contratación posterior</li>
+                            <li>✓ Redes de contactos profesionales</li>
+                            <li>✓ Egreso con experiencia certificada</li>
+                            <li>✓ Apoyo económico en algunos casos</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-orange-600 mb-4">Proceso de Selección</h3>
+                        <ol class="text-gray-700 space-y-3">
+                            <li>1. Solicitud en Vinculación</li>
+                            <li>2. Evaluación de expediente</li>
+                            <li>3. Entrevista individual</li>
+                            <li>4. Asignación a empresa</li>
+                            <li>5. Firma de convenio</li>
+                            <li>6. Inicio de prácticas</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bolsa de Trabajo -->
+    <section class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Bolsa de Trabajo</h2>
+            <div class="bg-white p-8 rounded-lg shadow">
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Nuestra Bolsa de Trabajo facilita la conexión entre egresados y empresas empleadoras. Contamos con un banco de vacantes actualizado con posiciones en diversos sectores y niveles.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-red-50 p-6 rounded text-center">
+                        <div class="text-4xl font-bold text-red-600 mb-2">450+</div>
+                        <p class="text-gray-700">Vacantes publicadas anualmente</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded text-center">
+                        <div class="text-4xl font-bold text-green-600 mb-2">89%</div>
+                        <p class="text-gray-700">Tasa de empleabilidad de egresados</p>
+                    </div>
+                    <div class="bg-purple-50 p-6 rounded text-center">
+                        <div class="text-4xl font-bold text-purple-600 mb-2">150+</div>
+                        <p class="text-gray-700">Empresas colaboradoras</p>
+                    </div>
+                </div>
+                <h3 class="font-bold text-lg text-gray-800 mb-4">Cómo usar la Bolsa de Trabajo:</h3>
+                <ol class="text-gray-700 space-y-3">
+                    <li>1. Registrarse en el portal de Bolsa de Trabajo</li>
+                    <li>2. Crear perfil profesional actualizado</li>
+                    <li>3. Cargar currículum vitae</li>
+                    <li>4. Filtrar ofertas por especialidad e interés</li>
+                    <li>5. Aplicar a las vacantes de interés</li>
+                    <li>6. Seguimiento de aplicaciones</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Relación con Empresas -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Relación con Empresas</h2>
+            <div class="space-y-6">
+                <div class="bg-gradient-to-r from-red-50 to-red-100 p-8 rounded-lg border-l-4 border-red-600">
+                    <h3 class="font-bold text-lg text-red-600 mb-3">Programa de Capacitación Empresarial</h3>
+                    <p class="text-gray-700 mb-3">
+                        Empresas colaboradoras realizan capacitaciones especializadas en nuestras instalaciones, proporcionando conocimientos actualizados en tecnologías y procesos específicos.
+                    </p>
+                    <p class="text-sm text-gray-600">Próximas capacitaciones: Automatización Industrial, Seguridad Cibernética, Gestión Ambiental</p>
+                </div>
+                <div class="bg-gradient-to-r from-green-50 to-green-100 p-8 rounded-lg border-l-4 border-green-600">
+                    <h3 class="font-bold text-lg text-green-600 mb-3">Mentorías Empresariales</h3>
+                    <p class="text-gray-700 mb-3">
+                        Profesionales de empresas colaboradoras actúan como mentores de estudiantes, guiándolos en decisiones de carrera y desarrollo profesional.
+                    </p>
+                    <p class="text-sm text-gray-600">Duración: 6 meses | Encuentros quincenales | Grupo de máximo 8 estudiantes</p>
+                </div>
+                <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-8 rounded-lg border-l-4 border-purple-600">
+                    <h3 class="font-bold text-lg text-purple-600 mb-3">Proyectos de Colaboración</h3>
+                    <p class="text-gray-700 mb-3">
+                        Estudiantes trabajan en proyectos reales de empresas, dando soluciones a problemas específicos del sector productivo.
+                    </p>
+                    <p class="text-sm text-gray-600">Ejemplo: Desarrollo de aplicaciones, diseño de procesos, análisis de datos</p>
+                </div>
+                <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-8 rounded-lg border-l-4 border-orange-600">
+                    <h3 class="font-bold text-lg text-orange-600 mb-3">Ferias de Empleo</h3>
+                    <p class="text-gray-700 mb-3">
+                        Eventos anuales donde empresas se presentan ante estudiantes y egresados, ofreciendo oportunidades de empleo directo y prácticas.
+                    </p>
+                    <p class="text-sm text-gray-600">Próxima Feria: Abril 2025 | Participarán 60+ empresas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

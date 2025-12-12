@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumnos - CBTIS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-4xl font-bold">Información para Alumnos</h1>
+            <p class="text-lg mt-2">Avisos, calendario y reglamentos</p>
+        </div>
+    </header>
+
+    <!-- Avisos para Alumnos -->
+    <section class="bg-yellow-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Avisos Importantes</h2>
+            <div class="space-y-4">
+                <div class="bg-yellow-100 border-l-4 border-yellow-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Exámenes Extraordinarios</h3>
+                    <p class="text-gray-700">Se realizarán del 15 al 26 de diciembre. Consulta tu horario en el tablero de avisos.</p>
+                </div>
+                <div class="bg-red-100 border-l-4 border-red-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Pago de Colegiatura</h3>
+                    <p class="text-gray-700">La fecha límite de pago para diciembre es el 15. Pagos atrasados generan intereses del 2%.</p>
+                </div>
+                <div class="bg-red-100 border-l-4 border-red-700 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Actividades Deportivas</h3>
+                    <p class="text-gray-700">Inscripción abierta para equipos de fútbol, basquetbol y voleibol. Cuotas especiales.</p>
+                </div>
+                <div class="bg-green-100 border-l-4 border-green-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Asesorías Académicas</h3>
+                    <p class="text-gray-700">Servicio gratuito de asesorías. Agenda tu cita con tu maestro de grupo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendario Escolar -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Calendario Escolar 2024-2025</h2>
+            <div class="bg-gray-50 p-8 rounded-lg">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-red-700 text-white">
+                            <th class="px-4 py-3">Período</th>
+                            <th class="px-4 py-3">Fechas</th>
+                            <th class="px-4 py-3">Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Semestre 1</td>
+                            <td class="px-4 py-3">Enero 13 - Mayo 30, 2025</td>
+                            <td class="px-4 py-3">Clases y evaluaciones continuas</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Exámenes Semestrales 1</td>
+                            <td class="px-4 py-3">Mayo 19 - Mayo 30, 2025</td>
+                            <td class="px-4 py-3">Evaluación de primer semestre</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Receso</td>
+                            <td class="px-4 py-3">Junio 1 - Agosto 31, 2025</td>
+                            <td class="px-4 py-3">Vacaciones de verano</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Semestre 2</td>
+                            <td class="px-4 py-3">Septiembre 1 - Diciembre 20, 2025</td>
+                            <td class="px-4 py-3">Clases y evaluaciones continuas</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Exámenes Semestrales 2</td>
+                            <td class="px-4 py-3">Diciembre 1 - Diciembre 20, 2025</td>
+                            <td class="px-4 py-3">Evaluación de segundo semestre</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Exámenes Extraordinarios</td>
+                            <td class="px-4 py-3">Diciembre 22-26, 2025</td>
+                            <td class="px-4 py-3">Oportunidad de regularización</td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="px-4 py-3 font-semibold">Receso Invernal</td>
+                            <td class="px-4 py-3">Diciembre 20 - Enero 12, 2026</td>
+                            <td class="px-4 py-3">Vacaciones de invierno</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reglamentos -->
+    <section class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Reglamentos Estudiantiles</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-lg text-red-600 mb-4">📋 Reglamento Académico</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li>• Asistencia mínima del 80% para evaluación</li>
+                        <li>• Máximo 3 inasistencias justificadas por mes</li>
+                        <li>• Prohibido el uso de celulares en clase</li>
+                        <li>• Uniforme obligatorio según turno</li>
+                        <li>• Entrega de tareas en fechas indicadas</li>
+                        <li>• Evaluación permanente</li>
+                        <li><a href="#" class="text-red-600 font-semibold hover:text-red-800">Descargar PDF →</a></li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-lg text-green-600 mb-4">👥 Reglamento de Convivencia</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li>• Respeto a compañeros y maestros</li>
+                        <li>• Prohibido fumar y consumir alcohol</li>
+                        <li>• No se permite violencia verbal o física</li>
+                        <li>• Cuidado del patrimonio institucional</li>
+                        <li>• Uso adecuado de instalaciones</li>
+                        <li>• Participación en actividades cívicas</li>
+                        <li><a href="#" class="text-red-600 font-semibold hover:text-red-800">Descargar PDF →</a></li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-lg text-purple-600 mb-4">🛡️ Reglamento de Seguridad</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li>• Cumplimiento de protocolos de evacuación</li>
+                        <li>• Uso obligatorio de equipo de seguridad</li>
+                        <li>• Prohibido ingresar a áreas restringidas</li>
+                        <li>• Reporte inmediato de incidentes</li>
+                        <li>• Manejo seguro de equipos</li>
+                        <li>• Primeros auxilios básicos requeridos</li>
+                        <li><a href="#" class="text-red-600 font-semibold hover:text-red-800">Descargar PDF →</a></li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="font-bold text-lg text-orange-600 mb-4">💻 Reglamento Tecnológico</h3>
+                    <ul class="text-gray-700 space-y-3">
+                        <li>• Uso responsable de laboratorios</li>
+                        <li>• Cuidado de equipos y software</li>
+                        <li>• Prohibido instalar programas no autorizados</li>
+                        <li>• Respeto a derechos de autor</li>
+                        <li>• No se permite acceso a sitios inapropiados</li>
+                        <li>• Backups periódicos de trabajo</li>
+                        <li><a href="#" class="text-red-600 font-semibold hover:text-red-800">Descargar PDF →</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información Académica -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Información Académica Relevante</h2>
+            <div class="space-y-6">
+                <div class="border-l-4 border-red-600 p-6 bg-red-50 rounded">
+                    <h3 class="font-bold text-lg text-red-600 mb-2">Criterios de Evaluación</h3>
+                    <p class="text-gray-700 mb-3">La evaluación es continua y se basa en:</p>
+                    <ul class="text-gray-700 grid grid-cols-1 md:grid-cols-2 gap-2">
+                        <li>✓ Participación en clase: 20%</li>
+                        <li>✓ Tareas y trabajos: 30%</li>
+                        <li>✓ Proyectos prácticos: 25%</li>
+                        <li>✓ Examen semestral: 25%</li>
+                    </ul>
+                </div>
+                <div class="border-l-4 border-green-600 p-6 bg-green-50 rounded">
+                    <h3 class="font-bold text-lg text-green-600 mb-2">Escala de Calificaciones</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
+                        <div>10: Excelente</div>
+                        <div>9: Muy Bien</div>
+                        <div>8: Bien</div>
+                        <div>7: Satisfactorio</div>
+                        <div>6: Suficiente</div>
+                        <div>5: Insuficiente</div>
+                    </div>
+                </div>
+                <div class="border-l-4 border-purple-600 p-6 bg-purple-50 rounded">
+                    <h3 class="font-bold text-lg text-purple-600 mb-2">Oportunidades de Recuperación</h3>
+                    <p class="text-gray-700">Los estudiantes con calificaciones inferiores a 6 pueden:</p>
+                    <ul class="text-gray-700 space-y-2 mt-3">
+                        <li>• Realizar trabajos adicionales de refuerzo</li>
+                        <li>• Participar en asesorías especiales</li>
+                        <li>• Presentar examen extraordinario</li>
+                        <li>• Solicitar plan de mejora académica</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

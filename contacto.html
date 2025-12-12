@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - CBTIS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-4xl font-bold">Contacto</h1>
+            <p class="text-lg mt-2">¿Tienes preguntas? Ponte en contacto con nosotros</p>
+        </div>
+    </header>
+
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Información de Contacto -->
+                <div class="bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-lg">
+                    <h2 class="text-2xl font-bold text-red-600 mb-6">Información de Contacto</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="text-3xl text-red-600">📍</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Ubicación</h3>
+                                <p class="text-gray-700">Calle Principal 123<br>Centro, Ciudad<br>Código Postal: 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-3xl text-red-600">📞</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Teléfono</h3>
+                                <p class="text-gray-700">
+                                    Conmutador: (555) 123-4567<br>
+                                    Extensión Servicios Escolares: 501<br>
+                                    Extensión Dirección: 100
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-3xl text-red-600">📧</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Correo Electrónico</h3>
+                                <p class="text-gray-700">
+                                    info@cbtis.edu.mx<br>
+                                    servicios@cbtis.edu.mx<br>
+                                    vinculacion@cbtis.edu.mx
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="text-3xl text-red-600">🕐</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 mb-1">Horarios de Atención</h3>
+                                <p class="text-gray-700">
+                                    Lunes a Viernes: 8:00 - 17:00<br>
+                                    Sábado: 9:00 - 13:00<br>
+                                    Domingo: Cerrado
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horarios Específicos -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-lg">
+                    <h2 class="text-2xl font-bold text-green-600 mb-6">Departamentos</h2>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded border-l-4 border-green-600">
+                            <h3 class="font-bold text-gray-800 mb-2">Dirección General</h3>
+                            <p class="text-sm text-gray-600">Ext. 100</p>
+                            <p class="text-sm text-gray-700">Lun-Vie: 9:00-17:00</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border-l-4 border-green-600">
+                            <h3 class="font-bold text-gray-800 mb-2">Servicios Escolares</h3>
+                            <p class="text-sm text-gray-600">Ext. 501</p>
+                            <p class="text-sm text-gray-700">Lun-Vie: 8:00-17:00</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border-l-4 border-green-600">
+                            <h3 class="font-bold text-gray-800 mb-2">Vinculación</h3>
+                            <p class="text-sm text-gray-600">Ext. 250</p>
+                            <p class="text-sm text-gray-700">Lun-Vie: 8:00-16:00</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border-l-4 border-green-600">
+                            <h3 class="font-bold text-gray-800 mb-2">Biblioteca</h3>
+                            <p class="text-sm text-gray-600">Ext. 302</p>
+                            <p class="text-sm text-gray-700">Lun-Vie: 7:30-17:30</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border-l-4 border-green-600">
+                            <h3 class="font-bold text-gray-800 mb-2">Centro de Cómputo</h3>
+                            <p class="text-sm text-gray-600">Ext. 215</p>
+                            <p class="text-sm text-gray-700">Lun-Vie: 7:00-19:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Redes Sociales -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-lg">
+                    <h2 class="text-2xl font-bold text-purple-600 mb-6">Síguenos</h2>
+                    
+                    <div class="space-y-4">
+                        <a href="#" class="flex items-center gap-4 bg-white p-4 rounded hover:shadow-lg transition">
+                            <div class="text-3xl">f</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800">Facebook</h3>
+                                <p class="text-sm text-gray-600">@CBTISOficial</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center gap-4 bg-white p-4 rounded hover:shadow-lg transition">
+                            <div class="text-3xl">𝕏</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800">Twitter</h3>
+                                <p class="text-sm text-gray-600">@CBTIS_Oficial</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center gap-4 bg-white p-4 rounded hover:shadow-lg transition">
+                            <div class="text-3xl">📷</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800">Instagram</h3>
+                                <p class="text-sm text-gray-600">@cbtis.oficial</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center gap-4 bg-white p-4 rounded hover:shadow-lg transition">
+                            <div class="text-3xl">▶️</div>
+                            <div>
+                                <h3 class="font-bold text-gray-800">YouTube</h3>
+                                <p class="text-sm text-gray-600">Canal CBTIS</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario de Contacto -->
+            <div class="bg-gradient-to-r from-red-50 to-red-100 p-8 rounded-lg">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Formulario de Contacto</h2>
+                
+                <form id="contactForm" class="space-y-6" onsubmit="handleSubmit(event)">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nombre" class="block font-semibold text-gray-800 mb-2">Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Tu nombre">
+                        </div>
+                        <div>
+                            <label for="email" class="block font-semibold text-gray-800 mb-2">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="tu@email.com">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="telefono" class="block font-semibold text-gray-800 mb-2">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="(555) 123-4567">
+                        </div>
+                        <div>
+                            <label for="asunto" class="block font-semibold text-gray-800 mb-2">Asunto *</label>
+                            <select id="asunto" name="asunto" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                                <option value="">Selecciona un asunto</option>
+                                <option value="inscripcion">Inscripción</option>
+                                <option value="servicios">Servicios Escolares</option>
+                                <option value="vinculacion">Vinculación</option>
+                                <option value="docente">Información Académica</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="mensaje" class="block font-semibold text-gray-800 mb-2">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" required rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 resize-none" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <input type="checkbox" id="terminos" name="terminos" required class="w-4 h-4">
+                        <label for="terminos" class="text-gray-700">
+                            Autorizo el uso de mis datos personales de acuerdo a la política de privacidad *
+                        </label>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <button type="submit" class="bg-red-700 text-white px-8 py-3 rounded-lg font-bold hover:bg-red-800 transition">
+                            Enviar Mensaje
+                        </button>
+                        <button type="reset" class="bg-gray-300 text-gray-800 px-8 py-3 rounded-lg font-bold hover:bg-gray-400 transition">
+                            Limpiar Formulario
+                        </button>
+                    </div>
+                </form>
+
+                <div id="successMessage" class="hidden mt-6 bg-green-100 border border-green-500 text-green-700 px-6 py-4 rounded-lg">
+                    ✓ ¡Mensaje enviado correctamente! Nos pondremos en contacto pronto.
+                </div>
+            </div>
+
+            <!-- Mapa Simulado -->
+            <div class="mt-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Ubicación</h2>
+                <div class="bg-gray-200 rounded-lg overflow-hidden shadow-lg">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.5029844699137!2d-99.13320922345107!3d19.42869008211206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f8f3c3c3c3c3%3A0x3c3c3c3c3c3c3c3c!2sM%C3%A9xico%20D.F.!5e0!3m2!1ses!2smx!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <p class="text-gray-600 text-sm mt-4">Mapa simulado. Ubicación: Calle Principal 123, Centro, Ciudad</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Simular validación y envío
+            const form = document.getElementById('contactForm');
+            const successMessage = document.getElementById('successMessage');
+            
+            // Mostrar mensaje de éxito
+            successMessage.classList.remove('hidden');
+            
+            // Limpiar formulario
+            form.reset();
+            
+            // Ocultar mensaje después de 5 segundos
+            setTimeout(() => {
+                successMessage.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - CBTIS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-4xl font-bold">Noticias CBTIS</h1>
+            <p class="text-lg mt-2">Actualidad y eventos de nuestro plantel</p>
+        </div>
+    </header>
+
+    <!-- Noticias -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="space-y-8">
+                <!-- Noticia 1 -->
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="md:flex">
+                        <div class="bg-gradient-to-r from-red-400 to-red-600 md:w-1/3 flex items-center justify-center p-8">
+                            <span class="text-white text-8xl">🤝</span>
+                        </div>
+                        <div class="p-8 md:w-2/3">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-semibold">Vinculación</span>
+                                <time class="text-gray-500 text-sm">30 de Noviembre, 2024</time>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4 text-gray-800">Convenio con Empresas Tecnológicas Líderes</h2>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                En un evento solemne, el CBTIS firma convenio de colaboración con tres empresas multinacionales del sector tecnológico. Este acuerdo permitirá que 200 estudiantes anuales realicen prácticas profesionales en ambientes reales de trabajo.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Las empresas se comprometieron a proporcionar capacitación especializada, mentorías personalizadas y oportunidades de empleo para nuestros egresados. El director general del CBTIS destacó la importancia de esta vinculación para mejorar la empleabilidad de nuestros estudiantes.
+                            </p>
+                            <div class="flex gap-4">
+                                <button class="bg-red-700 text-white px-6 py-2 rounded-lg hover:bg-red-800 transition">Leer más</button>
+                                <button class="border border-red-600 text-red-600 px-6 py-2 rounded-lg hover:bg-red-50 transition">Compartir</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Noticia 2 -->
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="md:flex flex-row-reverse">
+                        <div class="bg-gradient-to-r from-green-400 to-green-600 md:w-1/3 flex items-center justify-center p-8">
+                            <span class="text-white text-8xl">🏆</span>
+                        </div>
+                        <div class="p-8 md:w-2/3">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Logros Académicos</span>
+                                <time class="text-gray-500 text-sm">28 de Noviembre, 2024</time>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4 text-gray-800">Equipo de Robótica Gana Competencia Nacional</h2>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Nuestro equipo de robótica se llevó el primer lugar en la categoría senior de la "Competencia Nacional de Tecnología" realizada en Ciudad de México. El equipo, compuesto por 8 estudiantes de las especialidades de Programación y Electrónica, diseñó y construyó un robot capaz de resolver problemas complejos de manufactura automatizada.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Este logro representa el trabajo dedicado de nuestros docentes en laboratorios y la pasión de nuestros estudiantes por la innovación. Se prevé que el equipo represente al país en la competencia latinoamericana el próximo año.
+                            </p>
+                            <div class="flex gap-4">
+                                <button class="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition">Leer más</button>
+                                <button class="border border-green-600 text-green-600 px-6 py-2 rounded-lg hover:bg-green-50 transition">Compartir</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Noticia 3 -->
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="md:flex">
+                        <div class="bg-gradient-to-r from-purple-400 to-purple-600 md:w-1/3 flex items-center justify-center p-8">
+                            <span class="text-white text-8xl">👨‍🎓</span>
+                        </div>
+                        <div class="p-8 md:w-2/3">
+                            <div class="flex items-center gap-4 mb-4">
+                                <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">Eventos</span>
+                                <time class="text-gray-500 text-sm">25 de Noviembre, 2024</time>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-4 text-gray-800">Semana de Orientación Vocacional 2025</h2>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Se anuncia la próxima Semana de Orientación Vocacional que se realizará del 20 al 24 de enero de 2025. Durante esta semana, estudiantes de nivel medio superior del estado podrán participar en conferencias, talleres prácticos y visitas a nuestros laboratorios.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Se contará con la participación de profesionales de distintas áreas que hablarán sobre tendencias del mercado laboral, oportunidades de crecimiento y experiencias personales en sus campos profesionales. La asistencia es gratuita y totalmente abierta al público.
+                            </p>
+                            <div class="flex gap-4">
+                                <button class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition">Leer más</button>
+                                <button class="border border-purple-600 text-purple-600 px-6 py-2 rounded-lg hover:bg-purple-50 transition">Compartir</button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archivo de Noticias -->
+    <section class="bg-gray-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Archivo de Noticias</h2>
+            <div class="space-y-2">
+                <details class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+                    <summary class="font-semibold text-gray-800 flex justify-between items-center">
+                        <span>Noviembre 2024 (5 noticias)</span>
+                        <span class="text-lg">▼</span>
+                    </summary>
+                    <div class="mt-4 space-y-3 text-gray-700 border-t pt-4">
+                        <a href="#" class="block hover:text-red-600">• Convenio con Empresas Tecnológicas - 30 Nov</a>
+                        <a href="#" class="block hover:text-red-600">• Equipo de Robótica Gana Competencia - 28 Nov</a>
+                        <a href="#" class="block hover:text-red-600">• Semana de Orientación Vocacional 2025 - 25 Nov</a>
+                        <a href="#" class="block hover:text-red-600">• Inauguración de Nuevo Laboratorio - 20 Nov</a>
+                        <a href="#" class="block hover:text-red-600">• Certificación ISO 9001 Renovada - 15 Nov</a>
+                    </div>
+                </details>
+                <details class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+                    <summary class="font-semibold text-gray-800 flex justify-between items-center">
+                        <span>Octubre 2024 (3 noticias)</span>
+                        <span class="text-lg">▼</span>
+                    </summary>
+                    <div class="mt-4 space-y-3 text-gray-700 border-t pt-4">
+                        <a href="#" class="block hover:text-red-600">• Feria de Empleo Exitosa - 28 Oct</a>
+                        <a href="#" class="block hover:text-red-600">• Nuevas Prácticas Empresariales - 22 Oct</a>
+                        <a href="#" class="block hover:text-red-600">• Taller de Desarrollo de Software - 15 Oct</a>
+                    </div>
+                </details>
+                <details class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+                    <summary class="font-semibold text-gray-800 flex justify-between items-center">
+                        <span>Septiembre 2024 (4 noticias)</span>
+                        <span class="text-lg">▼</span>
+                    </summary>
+                    <div class="mt-4 space-y-3 text-gray-700 border-t pt-4">
+                        <a href="#" class="block hover:text-red-600">• Inicio de Semestre 2024-II - 2 Sep</a>
+                        <a href="#" class="block hover:text-red-600">• Bienvenida a Nuevos Estudiantes - 1 Sep</a>
+                        <a href="#" class="block hover:text-red-600">• Capacitación Docente - 20 Ago</a>
+                        <a href="#" class="block hover:text-red-600">• Mantenimiento de Instalaciones - 15 Ago</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

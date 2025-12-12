@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBTIS - Centro de Bachillerato Tecnológico Industrial y de Servicios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="bg-gradient-to-r from-red-700 to-red-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-4">Centro de Bachillerato Tecnológico</h1>
+            <h2 class="text-3xl font-semibold mb-6">Industrial y de Servicios</h2>
+            <p class="text-xl mb-8">"Educación de Calidad para un Futuro Tecnológico"</p>
+            <a href="#avisos" class="bg-white text-red-700 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+                Ver Avisos Importantes
+            </a>
+        </div>
+    </section>
+
+    <!-- Avisos Importantes -->
+    <section id="avisos" class="bg-yellow-50 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Avisos Importantes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-yellow-100 border-l-4 border-yellow-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Inscripción 2025</h3>
+                    <p class="text-gray-700">Se abren las inscripciones para el semestre 2025-I. Consulta los requisitos en Servicios Escolares.</p>
+                </div>
+                <div class="bg-red-100 border-l-4 border-red-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Suspensión de Clases</h3>
+                    <p class="text-gray-700">No habrá clases el 25 de diciembre. Ver calendario escolar completo en la sección Alumnos.</p>
+                </div>
+                <div class="bg-green-100 border-l-4 border-green-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Nuevas Becas</h3>
+                    <p class="text-gray-700">Disponibles becas 2025 para estudiantes con rendimiento académico sobresaliente.</p>
+                </div>
+                <div class="bg-blue-100 border-l-4 border-blue-500 p-6 rounded">
+                    <h3 class="font-bold text-lg text-gray-800 mb-2">Convocatoria</h3>
+                    <p class="text-gray-700">Participación en encuentro tecnológico nacional. Inscripciones hasta el 15 de diciembre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Noticias Recientes -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Noticias Recientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="bg-gradient-to-r from-red-400 to-red-600 h-40 flex items-center justify-center">
+                        <span class="text-white text-6xl">📰</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">Convenio con Empresas Tecnológicas</h3>
+                        <p class="text-gray-600 mb-4">Nuevo acuerdo de vinculación para prácticas profesionales en reconocidas empresas del sector.</p>
+                        <a href="noticias.html" class="text-red-600 font-semibold hover:text-red-800">Leer más →</a>
+                    </div>
+                </article>
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="bg-gradient-to-r from-green-400 to-green-600 h-40 flex items-center justify-center">
+                        <span class="text-white text-6xl">🏆</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">Estudiantes Ganan Competencia Nacional</h3>
+                        <p class="text-gray-600 mb-4">Equipo de robótica CBTIS se lleva primer lugar en la categoría senior.</p>
+                        <a href="noticias.html" class="text-red-600 font-semibold hover:text-red-800">Leer más →</a>
+                    </div>
+                </article>
+                <article class="border rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <div class="bg-gradient-to-r from-purple-400 to-purple-600 h-40 flex items-center justify-center">
+                        <span class="text-white text-6xl">👨‍🎓</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg mb-2">Semana de Orientación Vocacional</h3>
+                        <p class="text-gray-600 mb-4">Se realizará del 20 al 24 de enero con conferencias de profesionales de diversas áreas.</p>
+                        <a href="noticias.html" class="text-red-600 font-semibold hover:text-red-800">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-8">
+                <a href="noticias.html" class="bg-red-700 text-white px-8 py-3 rounded-lg font-bold hover:bg-red-800 transition">
+                    Ver Todas las Noticias
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enlaces de Acceso Rápido -->
+    <section class="bg-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-gray-800">Acceso Rápido</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="servicios.html" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-2">📋</div>
+                    <h3 class="font-bold text-gray-800">Inscripción</h3>
+                </a>
+                <a href="alumnos.html" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-2">📅</div>
+                    <h3 class="font-bold text-gray-800">Calendario</h3>
+                </a>
+                <a href="oferta.html" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-2">🎓</div>
+                    <h3 class="font-bold text-gray-800">Carreras</h3>
+                </a>
+                <a href="contacto.html" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition text-center">
+                    <div class="text-4xl mb-2">📞</div>
+                    <h3 class="font-bold text-gray-800">Contacto</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+    

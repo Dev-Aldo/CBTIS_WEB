@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta Educativa - CBTIS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/output.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-red-900 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="https://cbtis258.edu.mx/wp-content/uploads/2024/08/logoscbtis258.png" alt="Logo CBTIS" class="h-16">
+                </div>
+
+                <!-- Botón Menu Móvil -->
+                <button id="menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Menú Derecha (Desktop) -->
+                <ul id="menu" class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="hover:text-red-200 transition font-semibold">INICIO</a></li>
+                    <li><a href="nosotros.html" class="hover:text-red-200 transition font-semibold">PLANTEL</a></li>
+                    <li><a href="alumnos.html" class="hover:text-red-200 transition font-semibold">ALUMNOS</a></li>
+                    <li><a href="contacto.html" class="hover:text-red-200 transition font-semibold">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <!-- Menú Móvil -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-white border-opacity-20">
+                <a href="index.html" class="block py-2 hover:text-red-200 transition">INICIO</a>
+                <a href="nosotros.html" class="block py-2 hover:text-red-200 transition">PLANTEL</a>
+                <a href="oferta.html" class="block py-2 hover:text-red-200 transition">OFERTA EDUCATIVA</a>
+                <a href="servicios.html" class="block py-2 hover:text-red-200 transition">SERVICIOS</a>
+                <a href="alumnos.html" class="block py-2 hover:text-red-200 transition">ALUMNOS</a>
+                <a href="vinculacion.html" class="block py-2 hover:text-red-200 transition">VINCULACIÓN</a>
+                <a href="noticias.html" class="block py-2 hover:text-red-200 transition">NOTICIAS</a>
+                <a href="contacto.html" class="block py-2 hover:text-red-200 transition">CONTACTO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-red-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-4xl font-bold">Oferta Educativa</h1>
+            <p class="text-lg mt-2">Especialidades técnicas de calidad mundial</p>
+        </div>
+    </header>
+
+    <!-- Especialidades -->
+    <section class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="space-y-8">
+                <!-- Especialidad 1: Programación -->
+                <article class="bg-gradient-to-r from-red-50 to-red-100 border-l-4 border-red-600 p-8 rounded-lg">
+                    <div class="flex items-start gap-6">
+                        <div class="text-5xl">💻</div>
+                        <div class="flex-1">
+                            <h2 class="text-2xl font-bold text-red-600 mb-4">Especialidad en Programación</h2>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Descripción General</h3>
+                                    <p class="text-gray-700 leading-relaxed mb-4">
+                                        Forma profesionales capacitados en el desarrollo de software, aplicaciones web y móviles. Los estudiantes adquieren habilidades en programación orientada a objetos, bases de datos y desarrollo full-stack.
+                                    </p>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Ingreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Certificado de Secundaria</li>
+                                        <li>✓ Interés en tecnología</li>
+                                        <li>✓ Pensamiento lógico-matemático</li>
+                                        <li>✓ Habilidades de concentración</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Egreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Desarrollador de aplicaciones</li>
+                                        <li>✓ Programador web full-stack</li>
+                                        <li>✓ Especialista en bases de datos</li>
+                                        <li>✓ Analista de sistemas</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Campo Laboral</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Empresas de software</li>
+                                        <li>✓ Startups tecnológicas</li>
+                                        <li>✓ Agencias digitales</li>
+                                        <li>✓ Trabajo independiente/freelance</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Especialidad 2: Electrónica -->
+                <article class="bg-gradient-to-r from-purple-50 to-purple-100 border-l-4 border-purple-600 p-8 rounded-lg">
+                    <div class="flex items-start gap-6">
+                        <div class="text-5xl">⚡</div>
+                        <div class="flex-1">
+                            <h2 class="text-2xl font-bold text-purple-600 mb-4">Especialidad en Electrónica Industrial</h2>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Descripción General</h3>
+                                    <p class="text-gray-700 leading-relaxed mb-4">
+                                        Prepara técnicos especializados en instalación, mantenimiento y reparación de sistemas electrónicos industriales. Incluye automatización, control de procesos y sistemas de energía renovable.
+                                    </p>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Ingreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Certificado de Secundaria</li>
+                                        <li>✓ Aptitud para trabajos prácticos</li>
+                                        <li>✓ Conocimientos de física básica</li>
+                                        <li>✓ Responsabilidad y precisión</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Egreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Técnico en electrónica industrial</li>
+                                        <li>✓ Especialista en automatización</li>
+                                        <li>✓ Técnico en energías renovables</li>
+                                        <li>✓ Supervisor de sistemas</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Campo Laboral</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Plantas manufactureras</li>
+                                        <li>✓ Empresas de energía</li>
+                                        <li>✓ Industria automotriz</li>
+                                        <li>✓ Telecomunicaciones</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Especialidad 3: Administración -->
+                <article class="bg-gradient-to-r from-green-50 to-green-100 border-l-4 border-green-600 p-8 rounded-lg">
+                    <div class="flex items-start gap-6">
+                        <div class="text-5xl">📊</div>
+                        <div class="flex-1">
+                            <h2 class="text-2xl font-bold text-green-600 mb-4">Especialidad en Administración Empresarial</h2>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Descripción General</h3>
+                                    <p class="text-gray-700 leading-relaxed mb-4">
+                                        Forma administradores capaces de gestionar recursos, coordinar equipos y optimizar procesos empresariales. Incluye contabilidad, finanzas, recursos humanos y gestión de proyectos.
+                                    </p>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Ingreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Certificado de Secundaria</li>
+                                        <li>✓ Aptitud para matemáticas</li>
+                                        <li>✓ Habilidades de comunicación</li>
+                                        <li>✓ Liderazgo y organización</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Perfil de Egreso</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Administrador empresarial</li>
+                                        <li>✓ Contador administrativo</li>
+                                        <li>✓ Gestor de recursos humanos</li>
+                                        <li>✓ Analista de procesos</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Campo Laboral</h3>
+                                    <ul class="text-gray-700 space-y-1">
+                                        <li>✓ Empresas privadas</li>
+                                        <li>✓ Organizaciones públicas</li>
+                                        <li>✓ Instituciones financieras</li>
+                                        <li>✓ Consultoría empresarial</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">CBTIS</h3>
+                    <p class="text-gray-400">Formando profesionales técnicos de calidad para el desarrollo tecnológico del país.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Enlaces Rápidos</h3>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="nosotros.html" class="hover:text-white transition">Sobre Nosotros</a></li>
+                        <li><a href="oferta.html" class="hover:text-white transition">Programas Académicos</a></li>
+                        <li><a href="vinculacion.html" class="hover:text-white transition">Vinculación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">📍 Calle Principal 123, Ciudad</p>
+                    <p class="text-gray-400">📞 (555) 123-4567</p>
+                    <p class="text-gray-400">📧 info@cbtis.edu.mx</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Centro de Bachillerato Tecnológico Industrial y de Servicios. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
